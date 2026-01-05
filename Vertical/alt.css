@@ -1,0 +1,42 @@
+
+.path{
+  padding: 0%;
+  height: 200px;
+  width: 200px;
+  clip-path: path("M 0,10  A 10,10 0,0,1  10,0  L 190,0 A 10,10 0,0,1  200,10 L 200,160 A 10,10 0,0,1  190,170 L 120,170 A 10,10 0,0,0  110,180 L 110,190 A 10,10 0,0,1 100,200 L 10,200 A 10,10, 0,0,1 0,190 L 0,10 L 10,0 Z");
+  margin-top: 30px;
+  margin-left: 10px;
+
+}
+.last{
+  position: absolute;
+  background: linear-gradient( white, rgb(45, 27, 45));
+   padding-top: 30px;
+   padding-bottom: 30px;
+   padding-left: 10px;
+   padding-right: 50px;
+   border-radius: 10px;
+   margin-left: 100px;
+   margin-top: 100px;
+}
+.btt{
+  background-color: rgba(70, 70, 186, 0.922);
+  border: none;
+  width: 60px;
+  margin-left: -80px;
+  transform: translateY(-10px);
+  height: 20px;
+  color: white;
+  
+}
+.btt:hover{
+  width: 67px;
+  height: 25px;
+  padding: none;
+
+}
+.talk{
+  font-size: 10px;
+  font-family: Arial, Helvetica, sans-serif;
+  color: rgba(138, 138, 230, 0.922);
+}

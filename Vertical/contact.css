@@ -1,0 +1,124 @@
+body{
+    background-image: url('contact5.png');
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+.navbar{
+    position: fixed;
+    width: 100%;
+    height: 8%;
+    background-color:  rgb(45, 27, 45);
+      z-index: 100;
+      margin-top: -23px;
+      margin-left: -8px;
+   
+    
+    
+}
+.navbar ul{
+    list-style-type: none;
+    padding: 0px;
+    margin-top: -10px;
+   
+    
+    
+}
+.navbar a{
+    color: white;
+    text-decoration: none;
+    display: flex;
+    font-size: 10px;
+    margin: 30px;
+
+}
+.div{
+    margin-left: -200px;
+}
+
+
+.us button{
+    background-color:  rgba(113, 113, 199, 0.922);
+    border: 0px;
+    width: 80px;
+    height: 30px;
+    color: white;
+    z-index: 100;
+    margin-top: 6px;
+    margin-left: 1000px;
+    position: absolute;
+    position: fixed;
+}
+.us button:hover{
+    width: 90px;
+    height: 30px;
+    padding: 0px;
+}
+.book{
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    margin-left: -100px;
+    margin-right: -20px;
+}
+
+.navbar a:hover{
+    color: rgba(113, 113, 199, 0.922);
+}
+.navbar li{
+    float: left;
+    margin-left: 0px;
+    padding: 0px;
+}
+.pen{
+    color: rgb(250, 250, 254);
+    font-size: 20px;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+
+.con{
+   margin-left: 670px;
+   margin-top: 65px;
+   font-size: 40px;
+   font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+   position: absolute;
+}
+.acc{
+    color: white;
+    margin-left: 100px;
+    margin-top: 40px;
+    font-size: 40px;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    position: absolute;
+}
+.ul{
+    font-size: 15px;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    text-decoration: none;
+    color:white;
+    margin-left: 150px;
+    margin-top: 100px;
+    position: absolute;
+}
+.ul li{
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    padding: 20px;
+}
+.logo{
+    border-radius: 15px;
+    margin-left: -30px;
+    margin-top: -315px;
+    position: absolute;
+}
+.logo li{
+    width: 30px;
+    border-radius: 65px;
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    padding: 14px;
+    
+}
